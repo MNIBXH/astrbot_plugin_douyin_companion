@@ -1,7 +1,7 @@
 # 上游能力映射（自动生成，勿手改）
 
 - 上游：`kdcadmin/dsh_douyin_tools`（dsh-douyin-life `0.3.2`）
-- 基线 commit：`f01c4e27f2dd0e9d5721074b718e71aea741e2fa`
+- 基线 commit：`f0c5eb185adfb75f47252ea3a4e1f7171730564a`
 - 识别到 16 个 `dy_*` 工具
 - 本插件是 Python / AstrBot Star 插件，**不与上游做代码 merge**；下表是能力对齐状态。
 
