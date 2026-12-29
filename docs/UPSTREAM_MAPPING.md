@@ -1,7 +1,7 @@
 # 上游能力映射（自动生成，勿手改）
 
-- 上游：`kdcadmin/dsh_douyin_tools`（dsh-douyin-life `0.3.1`）
-- 基线 commit：`633c37be431751eefe719b9e577e374c41349add`
+- 上游：`kdcadmin/dsh_douyin_tools`（dsh-douyin-life `0.3.2`）
+- 基线 commit：`f01c4e27f2dd0e9d5721074b718e71aea741e2fa`
 - 识别到 16 个 `dy_*` 工具
 - 本插件是 Python / AstrBot Star 插件，**不与上游做代码 merge**；下表是能力对齐状态。
 
@@ -26,8 +26,8 @@
 
 ## 本次变更
 
-- 新增工具：`dy_favorite`, `dy_like_comment`, `dy_mentions`
-- 移除工具：`dy_chat_send`, `dy_chat_sticker`, `dy_chrome_open`, `dy_cleanup`, `dy_dm_inbox`, `dy_dm_poll`, `dy_dm_round`, `dy_feed`, `dy_hot`, `dy_hot_videos`, `dy_login_sms`, `dy_login_sms_submit`, `dy_my_posts`, `dy_my_videos`, `dy_reconcile_pending`, `dy_remember`, `dy_reply`, `dy_reply_round`, `dy_share`, `dy_thumb`, `dy_watch`
+- 新增工具：（无）
+- 移除工具：（无）
 
 ## 移植原则
 
